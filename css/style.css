@@ -9718,3 +9718,86 @@ textarea.form-control {
     background: #111111;
     padding: 5px;
 }
+
+/* =================================
+   SANJANA'S NAVY & MINT THEME
+================================= */
+
+:root {
+    --navy: #102432;
+    --section-navy: #172F3D;
+    --mint: #36A88A;
+    --white: #F5F7F6;
+    --light-text: #C0CDD3;
+}
+
+/* Main background */
+body {
+    background: var(--navy) !important;
+    color: var(--light-text) !important;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--white);
+}
+
+/* Links */
+a {
+    color: var(--mint);
+}
+
+a:hover,
+a:focus {
+    color: var(--white);
+}
+
+/* Highlighted text */
+.text-primary {
+    color: var(--mint) !important;
+}
+
+/* Navigation */
+.ftco-navbar-light .navbar-nav > .nav-item > .nav-link span:before {
+    background: var(--mint);
+}
+
+.ftco-navbar-light .navbar-brand:hover,
+.ftco-navbar-light .navbar-nav > .nav-item > .nav-link:hover {
+    color: var(--mint) !important;
+}
+
+/* Sections */
+.ftco-section {
+    background: var(--navy);
+}
+
+/* Cards */
+.resume-wrap {
+    background: var(--section-navy);
+    border: 1px solid rgba(54, 168, 138, 0.15);
+    border-radius: 10px;
+}
+
+/* Dates */
+.resume-wrap .date {
+    color: var(--mint);
+}
+
+/* Buttons */
+.btn.btn-primary {
+    background: var(--mint) !important;
+    border-color: var(--mint) !important;
+    color: var(--navy) !important;
+}
+
+.btn.btn-primary:hover {
+    background: transparent !important;
+    color: var(--mint) !important;
+    border-color: var(--mint) !important;
+}
+
+/* Footer */
+.ftco-footer {
+    background: var(--section-navy);
+}

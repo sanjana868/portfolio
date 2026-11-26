@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Shreya Bhat | Portfolio</title>
+    <title>Sanjana yatnalli | Portfolio</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
@@ -19,13 +19,13 @@
     <link rel="stylesheet" href="css/style.css">
 
     <style>
-        :root {
-            --black: #000000;
-            --dark: #171717;
-            --orange: #FF8C00;
-            --white: #FFFFFF;
-            --grey: #BDBDBD;
-        }
+       :root {
+    --black: #102432;
+    --dark: #172F3D;
+    --orange: #36A88A;
+    --white: #F5F7F6;
+    --grey: #C0CDD3;
+}
 
         html {
             scroll-behavior: smooth;
@@ -44,7 +44,7 @@
 }
 
 #home {
-    padding-bottom: 30px;
+    padding-bottom: 0;
 }
 
 #about {
@@ -383,6 +383,230 @@
     transform: translateY(-6px);
     border-color: #FF8C00;
 }
+/* SKILL CARDS DESIGN */
+.skill {
+    background: #172F3D;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(54, 168, 138, 0.2);
+    transition: all 0.3s ease;
+}
+
+.skill:hover {
+    transform: translateY(-5px);
+    border-color: #36A88A;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.skill-name {
+    color: #F5F7F6;
+    font-weight: 500;
+}
+
+.skill-track {
+    background: #294452;
+    height: 8px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.skill-fill {
+    background: #36A88A;
+    border-radius: 10px;
+}
+
+/* EDUCATION VERTICAL TIMELINE */
+
+.education-timeline {
+    max-width: 950px;
+    margin: 40px auto;
+    padding-left: 40px;
+    position: relative;
+}
+
+.education-timeline::before {
+    content: "";
+    position: absolute;
+    left: 12px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: #36A88A;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 35px;
+    padding-left: 25px;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -35px;
+    top: 8px;
+    width: 18px;
+    height: 18px;
+    background: #36A88A;
+    border: 4px solid #102432;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.timeline-content {
+    background: #172F3D;
+    padding: 25px 30px;
+    border-radius: 12px;
+    border: 1px solid rgba(54, 168, 138, 0.25);
+    transition: all 0.3s ease;
+}
+
+.timeline-content:hover {
+    transform: translateX(8px);
+    border-color: #36A88A;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.timeline-content .date {
+    color: #36A88A;
+    font-weight: 600;
+}
+
+.timeline-content h4 {
+    color: #F5F7F6;
+    margin: 10px 0;
+}
+
+.timeline-content p {
+    color: #C0CDD3;
+    margin-bottom: 8px;
+}
+
+@media (max-width: 576px) {
+    .education-timeline {
+        padding-left: 30px;
+    }
+
+    .timeline-content {
+        padding: 20px;
+    }
+}
+
+
+/* CERTIFICATION SHOWCASE WITH GLOW EFFECTS */
+
+.certification-card {
+    background: #172F3D;
+    padding: 28px;
+    border-radius: 14px;
+    border: 1px solid rgba(54, 168, 138, 0.25);
+    height: 100%;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.certification-card:hover {
+    transform: translateY(-7px);
+    border-color: #36A88A;
+    box-shadow: 0 0 15px rgba(54, 168, 138, 0.35);
+}
+
+.cert-year {
+    display: inline-block;
+    color: #36A88A;
+    background: rgba(54, 168, 138, 0.12);
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 18px;
+    box-shadow: 0 0 10px rgba(54, 168, 138, 0.25);
+}
+
+.certification-card h4 {
+    color: #F5F7F6;
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.certification-card p {
+    color: #C0CDD3;
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.cert-status {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 7px 13px;
+    border-radius: 20px;
+    background: rgba(54, 168, 138, 0.12);
+    color: #6ed9bd;
+    font-size: 11px;
+    font-weight: 600;
+    box-shadow: 0 0 10px rgba(54, 168, 138, 0.25);
+}
+
+/* COMPLETED - GREEN GLOW */
+.cert-status:not(:contains("In Progress")) {
+    color: #36D68A;
+}
+
+/* IN PROGRESS - RED GLOW */
+.cert-progress {
+    color: #FF6B6B;
+    background: rgba(255, 107, 107, 0.12);
+    box-shadow: 0 0 12px rgba(255, 107, 107, 0.3);
+}
+
+/* PROJECT TITLE COLORS */
+
+.project-content h4 {
+    color: #F5F7F6 !important;
+    font-weight: 600;
+}
+
+.project-content .orange {
+    color: #36A88A !important;
+}
+
+/* THEME-MATCHING PROJECT CARDS */
+
+.project-card {
+    background: #172F3D !important;
+    border: 1px solid rgba(54, 168, 138, 0.25);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    border-color: #36A88A;
+    box-shadow: 0 0 18px rgba(54, 168, 138, 0.25);
+}
+
+.project-content {
+    background: #172F3D !important;
+    padding: 22px;
+}
+
+.project-content h4 {
+    color: #F5F7F6 !important;
+}
+
+.project-content p {
+    color: #C0CDD3;
+}
+
+.project-content .orange {
+    color: #36A88A !important;
+}
+
+
+
 
     </style>
 </head>
@@ -392,7 +616,7 @@
 <!-- NAVBAR -->
 <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
     <div class="container">
-        <a class="navbar-brand" href="#home">shreya bhat</a>
+        <a class="navbar-brand" href="#home">sanjana yatnalli</a>
 
         <button class="navbar-toggler" type="button" data-toggle="collapse"
                 data-target="#portfolioNavbar" aria-controls="portfolioNavbar"
@@ -418,13 +642,14 @@
         <div class="row align-items-center">
             <div class="col-lg-6">
                 <p class="orange">HELLO!</p>
-                <h1>I'm <span>Shreya</span></h1>
+                <h1>I'm <span>Sanjana</span></h1>
                 <h2>Student</h2>
                 <h3>Aspiring IT Professional</h3>
 
                 <p class="mt-4">
-                    A BCA student passionate about technology, programming
-                    and exploring the field of cybersecurity.
+                    An enthusiastic BCA student passionate about technology,
+    web development, programming and exploring new opportunities
+    in the IT industry.
                 </p>
 
                 <div class="mt-4">
@@ -450,28 +675,27 @@
 
         <div class="row align-items-center">
             <div class="col-lg-5 text-center">
-                <img src="images/about-me.png" alt="About Shreya"
+                <img src="images/about-me.png" alt="About Sanjana"
                      class="about-image">
             </div>
 
             <div class="col-lg-7">
-                <h3 class="mb-3">I'm Shreya Bhat</h3>
+                <h3 class="mb-3">I'm Sanjana Yatnalli</h3>
 
                 <p>
-                    I am a Bachelor of Computer Applications (BCA) student
-                    with a strong interest in Information Technology and
-                    Cybersecurity. I have basic knowledge of programming
-                    languages such as Python and Java, along with HTML,
-                    CSS, SQL, and Computer Networks. I enjoy exploring new
-                    technologies, learning security concepts, and solving
-                    technical problems. I am a quick learner who is eager
-                    to develop new skills and gain practical experience.
-                    My goal is to build a successful career in the IT
-                    industry while continuously learning and growing.
-                </p>
+    An enthusiastic BCA student passionate about exploring the
+    world of technology and creating meaningful digital solutions.
+    I enjoy turning ideas into practical projects, experimenting
+    with web development, and understanding how software works
+    behind the scenes. With an interest in programming, database
+    management, and cybersecurity, I am always eager to take on
+    new challenges and expand my knowledge. I aspire to grow as
+    an IT professional by combining creativity, curiosity, and
+    continuous learning.
+</p>
 
                 <div class="details mt-4">
-                    <p><strong>Name:</strong> Shreya Bhat</p>
+                    <p><strong>Name:</strong> Sanjana Yatnalli</p>
                     <p><strong>Degree:</strong> Bachelor of Computer Applications (BCA)</p>
                     <p><strong>College:</strong> KLE Society's P.C. Jabin Science College</p>
                     <p><strong>Duration:</strong> 2024–2027</p>
@@ -493,52 +717,57 @@
             <p>Technical skills and concepts I am learning and practising.</p>
         </div>
 
-        <div class="row">
-            <div class="col-md-6">
+       
+<div class="row">
+    <div class="col-md-6">
 
-                <div class="skill">
-                    <div class="skill-name"><span>HTML</span><span>85%</span></div>
-                    <div class="skill-track"><div class="skill-fill" style="width:85%"></div></div>
-                </div>
+        <div class="skill">
+            <div class="skill-name"><span>Java</span><span>65%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width:65%"></div></div>
+        </div>
 
-                <div class="skill">
-                    <div class="skill-name"><span>CSS</span><span>75%</span></div>
-                    <div class="skill-track"><div class="skill-fill" style="width:75%"></div></div>
-                </div>
+        <div class="skill">
+            <div class="skill-name"><span>Python</span><span>60%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width:60%"></div></div>
+        </div>
 
-                <div class="skill">
-                    <div class="skill-name"><span>Python</span><span>60%</span></div>
-                    <div class="skill-track"><div class="skill-fill" style="width:60%"></div></div>
-                </div>
+        <div class="skill">
+            <div class="skill-name"><span>HTML</span><span>85%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width:85%"></div></div>
+        </div>
 
-                <div class="skill">
-                    <div class="skill-name"><span>Java</span><span>60%</span></div>
-                    <div class="skill-track"><div class="skill-fill" style="width:60%"></div></div>
-                </div>
+        <div class="skill">
+            <div class="skill-name"><span>CSS</span><span>80%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width:80%"></div></div>
+        </div>
 
-            </div>
+    </div>
 
-            <div class="col-md-6">
+    <div class="col-md-6">
 
-                <div class="skill">
-                    <div class="skill-name"><span>SQL</span><span>75%</span></div>
-                    <div class="skill-track"><div class="skill-fill" style="width:75%"></div></div>
-                </div>
+        <div class="skill">
+            <div class="skill-name"><span>JavaScript</span><span>65%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width:65%"></div></div>
+        </div>
 
-                <div class="skill">
-                    <div class="skill-name"><span>Computer Networks</span><span>70%</span></div>
-                    <div class="skill-track"><div class="skill-fill" style="width:70%"></div></div>
-                </div>
+        <div class="skill">
+            <div class="skill-name"><span>SQL</span><span>75%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width:75%"></div></div>
+        </div>
 
-                <div class="skill">
-                    <div class="skill-name"><span>Cybersecurity Basics</span><span>50%</span></div>
-                    <div class="skill-track"><div class="skill-fill" style="width:50%"></div></div>
-                </div>
+        <div class="skill">
+            <div class="skill-name"><span>Computer Networks</span><span>70%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width:70%"></div></div>
+        </div>
 
-                <div class="skill">
-                    <div class="skill-name"><span>Power BI</span><span>60%</span></div>
-                    <div class="skill-track"><div class="skill-fill" style="width:60%"></div></div>
-                </div>
+        <div class="skill">
+            <div class="skill-name"><span>Cybersecurity Basics</span><span>60%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width:60%"></div></div>
+        </div>
+
+    </div>
+</div>
+
 
             </div>
         </div>
@@ -552,87 +781,101 @@
             <h2>My <span>Education</span></h2>
         </div>
 
-        <div class="row">
-            <div class="col-md-6 mb-4">
-                <div class="dark-card">
-                    <span class="date">2024 – 2027</span>
-                    <h4>Bachelor of Computer Applications (BCA)</h4>
-                    <p>KLE Society's P.C. Jabin Science College</p>
-                    <p>Currently Pursuing</p>
-                </div>
-            </div>
+        
+<div class="education-timeline">
 
-            <div class="col-md-6 mb-4">
-                <div class="dark-card">
-                    <span class="date">2022 – 2024</span>
-                    <h4>PUC (12th)</h4>
-                    <p>JSS R.S. Hukkerikar PU College</p>
-                    <p>Result: Distinction</p>
-                </div>
-            </div>
-
-            <div class="col-md-6 mb-4">
-                <div class="dark-card">
-                    <span class="date">2021 – 2022</span>
-                    <h4>SSLC (10th)</h4>
-                    <p>Navanagar Rotary Eng Med High School</p>
-                    <p>Hubballi, Karnataka</p>
-                    <p>Percentage: 75.74%</p>
-                </div>
-            </div>
+    <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+            <span class="date">2024 – 2027</span>
+            <h4>Bachelor of Computer Applications (BCA)</h4>
+            <p>KLE Society's P.C. Jabin Science College</p>
+            <p>Currently Pursuing</p>
         </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+            <span class="date">2022 – 2024</span>
+            <h4>PUC (12th)</h4>
+            <p>Chethan PU College of Commerce</p>
+            <p>Completed</p>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+            <span class="date">2021 – 2022</span>
+            <h4>SSLC (10th)</h4>
+            <p>Chethan Public School</p>
+            <p>Completed</p>
+        </div>
+    </div>
+
+</div>
+
 
         <div class="section-title mt-5">
             <h2>Certifications <span>& Training</span></h2>
         </div>
 
-        <div class="row">
-            <div class="col-md-6 mb-4">
-                <div class="dark-card">
-                    <span class="date">2024</span>
-                    <h4>UI/UX Design using Figma</h4>
-                    <p>Seminarroom Education Pvt. Ltd.</p>
-                </div>
-            </div>
+        
+<div class="row certification-grid">
 
-            <div class="col-md-6 mb-4">
-                <div class="dark-card">
-                    <span class="date">2025</span>
-                    <h4>Front-End Development</h4>
-                    <p>42-Hour Certificate Course</p>
-                    <p>Seminarroom Education Pvt. Ltd.</p>
-                </div>
-            </div>
-
-            <div class="col-md-6 mb-4">
-                <div class="dark-card">
-                    <span class="date">2025</span>
-                    <h4>Power BI Workshop</h4>
-                    <p>Seminarroom Education Pvt. Ltd.</p>
-                </div>
-            </div>
-
-            <div class="col-md-6 mb-4">
-                <div class="dark-card">
-                    <span class="date">2026</span>
-                    <h4>Java Spring Boot and Hibernate</h4>
-                    <p>42-Hour Certificate Course</p>
-                    <p>Seminarroom Education Pvt. Ltd.</p>
-                </div>
-            </div>
-
-            <div class="col-md-6 mb-4">
-                <div class="dark-card">
-                    <span class="date">Currently Learning</span>
-                    <h4>Ethical Hacking Course</h4>
-                    <p>Internship Studio</p>
-                    <p>In Progress</p>
-                </div>
-            </div>
+    <div class="col-md-6 mb-4">
+        <div class="certification-card">
+            <span class="cert-year">2024</span>
+            <h4>UI/UX Design using Figma</h4>
+            <p>Seminarroom Education Pvt. Ltd.</p>
+            <span class="cert-status">Completed</span>
         </div>
+    </div>
+
+    <div class="col-md-6 mb-4">
+        <div class="certification-card">
+            <span class="cert-year">2025</span>
+            <h4>Front-End Development</h4>
+            <p>42-Hour Certificate Course</p>
+            <p>Seminarroom Education Pvt. Ltd.</p>
+            <span class="cert-status">Completed</span>
+        </div>
+    </div>
+
+    <div class="col-md-6 mb-4">
+        <div class="certification-card">
+            <span class="cert-year">2025</span>
+            <h4>Power BI Workshop</h4>
+            <p>Seminarroom Education Pvt. Ltd.</p>
+            <span class="cert-status">Completed</span>
+        </div>
+    </div>
+
+    <div class="col-md-6 mb-4">
+        <div class="certification-card">
+            <span class="cert-year">2026</span>
+            <h4>Java Spring Boot and Hibernate</h4>
+            <p>42-Hour Certificate Course</p>
+            <p>Seminarroom Education Pvt. Ltd.</p>
+            <span class="cert-status">Completed</span>
+        </div>
+    </div>
+
+    <div class="col-md-6 mb-4">
+        <div class="certification-card">
+            <span class="cert-year">Currently Learning</span>
+            <h4>Ethical Hacking Course</h4>
+            <p>Internship Studio</p>
+            <span class="cert-status cert-progress">In Progress</span>
+        </div>
+    </div>
+
+</div>
+
 
        <div class="text-center mt-4">
-    <a href="resume.pdf" class="btn-orange" download="Shreya_Bhat_Resume.pdf">
+    <a href="Sanjana_Yatnalli.pdf" class="btn-orange" download="Shreya_Bhat_Resume.pdf">
         Download CV
     </a>
 </div>
@@ -640,12 +883,13 @@
 </section>
 
 
+
 <!-- PROJECTS -->
 <section id="projects">
     <div class="container">
         <div class="section-title">
             <h2>My <span>Projects</span></h2>
-            <p>Some of the projects I have completed or am currently developing.</p>
+            <p>Explore some of my projects, practical work and ongoing developments.</p>
         </div>
 
         <div class="row">
@@ -659,15 +903,11 @@
                     <div class="project-content">
                         <h4>College Placement Management System</h4>
                         <p>
-                            A project focused on managing student placement
-                            activities and related information.
+                            A web-based application designed to simplify
+                            college placement activities, manage student
+                            information and organise recruitment processes.
                         </p>
-                        <a href="https://github.com/shreya-bhat26/College-Placement-Management-System"
-   target="_blank"
-   rel="noopener noreferrer"
-   class="btn-outline">
-    GitHub Repository
-</a>
+                        <p class="orange">React | Node.js | MongoDB</p>
                     </div>
                 </div>
             </div>
@@ -676,20 +916,16 @@
             <div class="col-md-6 col-lg-4 mb-4">
                 <div class="project-card">
                     <img src="images/project_2.jpg"
-                         alt="Portfolio Website">
+                         alt="Student Placement Management System">
 
                     <div class="project-content">
-                        <h4>Portfolio Website</h4>
+                        <h4>Student Placement Management System</h4>
                         <p>
-                            A personal website to showcase my education,
-                            technical skills, projects and learning journey.
+                            A platform developed to manage student placement
+                            records, job opportunities and recruitment-related
+                            information efficiently.
                         </p>
-                        <a href="https://github.com/shreya-bhat26/College-Placement-Management-System"
-   target="_blank"
-   rel="noopener noreferrer"
-   class="btn-outline">
-    GitHub Repository
-</a>
+                        <p class="orange">React | Node.js | MongoDB</p>
                     </div>
                 </div>
             </div>
@@ -698,18 +934,16 @@
             <div class="col-md-6 col-lg-4 mb-4">
                 <div class="project-card">
                     <img src="images/project_3.jpg"
-                         alt="Student Management System">
+                         alt="Restaurant Website">
 
                     <div class="project-content">
-                        <h4>Student Management System</h4>
+                        <h4>Restaurant Website</h4>
                         <p>
-                            A project designed to organise and manage
-                            student-related information.
+                            A responsive restaurant website featuring an
+                            attractive interface, food information and
+                            an easy-to-use browsing experience.
                         </p>
-                        <a href="#" class="btn-outline"
-                           onclick="return false;">
-                            GitHub Repository
-                        </a>
+                        <p class="orange">HTML | CSS | JavaScript</p>
                     </div>
                 </div>
             </div>
@@ -718,20 +952,17 @@
             <div class="col-md-6 col-lg-4 mb-4">
                 <div class="project-card">
                     <img src="images/project_4.jpg"
-                         alt="HR Analytics Dashboard">
+                         alt="Cyber Shield Guard 3D">
 
                     <div class="project-content">
-                        <h4>HR Analytics Dashboard</h4>
+                        <h4>Cyber Shield Guard 3D</h4>
                         <p>
-                            An interactive dashboard designed to analyze
-                            HR data and present workforce insights through
-                            visual reports.
+                            An ongoing cybersecurity project focused on
+                            exploring security concepts and creating an
+                            interactive 3D web experience.
                         </p>
-                        <p class="orange">Tool: Power BI</p>
-                        <a href="#" class="btn-outline"
-                           onclick="return false;">
-                            GitHub Repository
-                        </a>
+                        <p class="orange">Python | Flask | Three.js</p>
+                        <p class="orange">Status: In Progress</p>
                     </div>
                 </div>
             </div>
@@ -740,19 +971,16 @@
             <div class="col-md-6 col-lg-4 mb-4">
                 <div class="project-card">
                     <img src="images/project_5.jpg"
-                         alt="Cybersecurity Project">
+                         alt="Personal Portfolio Website">
 
                     <div class="project-content">
-                        <h4>Cybersecurity Project</h4>
+                        <h4>Personal Portfolio Website</h4>
                         <p>
-                            A cybersecurity-related project that I am
-                            currently exploring and developing.
+                            A personal portfolio website created to showcase
+                            educational background, technical skills,
+                            projects and professional interests.
                         </p>
-                        <p class="orange">Status: In Progress</p>
-                        <a href="#" class="btn-outline"
-                           onclick="return false;">
-                            GitHub Repository
-                        </a>
+                        <p class="orange">HTML | CSS | JavaScript | Bootstrap | SCSS</p>
                     </div>
                 </div>
             </div>
@@ -760,6 +988,7 @@
         </div>
     </div>
 </section>
+
 
 
 <!-- CONTACT -->
@@ -785,11 +1014,11 @@
                 <div class="contact-card">
                     <h4>GitHub</h4>
                     <p>Explore my projects and code.</p>
-                   <a href="https://github.com/shreya-bhat26"
+                   <a href="https://github.com/sanjana868"
    target="_blank"
    rel="noopener noreferrer"
-   class="btn-outline">
-    GitHub Profile
+    class="btn-outline">
+    GitHub
 </a>
                 </div>
             </div>
@@ -798,7 +1027,7 @@
                 <div class="contact-card">
                     <h4>LinkedIn</h4>
                     <p>Connect with me professionally.</p>
-                    <a href="https://www.linkedin.com/in/shreya-bhat-ab897744b//"
+                    <a href="https://www.linkedin.com/in/sanjanaa-yatnalli-426658429"
    target="_blank"
    rel="noopener noreferrer"
    class="btn-outline">
@@ -814,7 +1043,7 @@
 <footer>
     <div class="container">
         <p>
-            Designed &amp; Developed by <span>Shreya Bhat</span>
+            Designed &amp; Developed by <span>Sanjana_Yatnalli</span>
         </p>
         <p>
             Copyright &copy; <span id="year"></span> All rights reserved |

@@ -2,14 +2,14 @@
 @import 'bootstrap/variables';
 
 $font-primary: 'Poppins',Arial, sans-serif;
-// Purple + Cyan Portfolio Theme
+// Dark Navy + Muted Mint Portfolio Theme
 
-$white: #ffffff;
-$black: #171525;
-$darken: #232036;
+$white: #F5F7F6;
+$black: #102432;
+$darken: #172F3D;
 
-$primary: #A78BFA;
-$secondary: #22D3EE;
+$primary: #36A88A;
+$secondary: #75CDB3;
 
 
 @mixin border-radius($radius) {
